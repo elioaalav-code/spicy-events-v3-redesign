@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Spicy Event — peperoncino">
+  <defs>
+    <linearGradient id="bodyGrad" x1="0.2" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#E25540"/>
+      <stop offset="55%" stop-color="#C2392B"/>
+      <stop offset="100%" stop-color="#7A1E15"/>
+    </linearGradient>
+    <linearGradient id="highlightGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D7FF3F" stop-opacity="0.55"/>
+      <stop offset="60%" stop-color="#D7FF3F" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#D7FF3F" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="stemGrad" x1="0.2" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#3D2E25"/>
+      <stop offset="60%" stop-color="#2A1F18"/>
+      <stop offset="100%" stop-color="#140A07"/>
+    </linearGradient>
+    <radialGradient id="shineGrad" cx="0.35" cy="0.3" r="0.4">
+      <stop offset="0%" stop-color="#FAF6EE" stop-opacity="0.75"/>
+      <stop offset="60%" stop-color="#FAF6EE" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <path d="M 168 88 Q 130 60 96 70 Q 110 96 138 102 Q 158 104 170 96 Z"
+        fill="url(#stemGrad)" opacity="0.92"/>
+
+  <path d="M 192 70 Q 188 100 200 130 Q 218 142 218 110 Q 215 88 208 76 Q 200 68 192 70 Z"
+        fill="url(#stemGrad)"/>
+
+  <path d="M 200 130
+           Q 268 138 296 192
+           Q 318 246 308 308
+           Q 296 372 252 416
+           Q 218 446 188 446
+           Q 168 442 162 422
+           Q 158 396 174 372
+           Q 192 344 204 312
+           Q 212 280 206 248
+           Q 198 216 188 184
+           Q 182 156 200 130 Z"
+        fill="url(#bodyGrad)"/>
+
+  <path d="M 222 156
+           Q 252 168 270 200
+           Q 280 234 268 270
+           Q 252 312 230 348"
+        fill="none" stroke="url(#highlightGrad)" stroke-width="22"
+        stroke-linecap="round"/>
+
+  <ellipse cx="232" cy="190" rx="14" ry="32" fill="url(#shineGrad)" transform="rotate(20 232 190)"/>
+
+  <path d="M 188 446 Q 178 460 168 472 Q 162 480 168 482 Q 178 480 188 466 Z"
+        fill="#3F0E0A"/>
+
+  <ellipse cx="208" cy="138" rx="22" ry="6" fill="#140A07" opacity="0.22"/>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "name": "spicy-event-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Spicy Event Adami 2.0 — sito + assistant AI",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  }
+}
